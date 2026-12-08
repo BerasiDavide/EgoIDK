@@ -1,0 +1,12 @@
+# Core (data loading, scoring, API models)
+decord>=0.6.0
+pillow==12.2.0
+tqdm
+google-genai>=2.25.0          # Gemini models and the LLM judge (Vertex AI)
+google-cloud-storage>=3.13.0  # clip uploads for Gemini video inference
+openai>=2.32.0                # GPT models
+
+# Open-weight models (GPU), pinned to the versions the paper used.
+vllm==0.19.1          # brings torch 2.10 (CUDA 12.8)
+transformers==5.5.4
+qwen-vl-utils==0.0.14
